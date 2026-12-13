@@ -1,4 +1,4 @@
-# HotelHub – Hotel Management System
+# HotelHu – Hotel Management System
 
 ## Project Overview
 HotelHub is a hotel management system developed as part of the Advanced Software Engineering course at An-Najah National University.
